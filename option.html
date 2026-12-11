@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Launcher options</title>
+</head>
+
+<body>
+<main>
+    <section class="title-option">
+        <h1><b>Launcher options</b></h1>
+    </section>
+    <p></p>
+    <section class="profile">
+        <h2>User Profile</h2>
+        <p>You can set your username below:</p>
+            <div class="input-username">
+                <label for="user">Username:</label>
+                <input type="text" id="user">
+            </div>
+    <section class="game-settings">
+        <h2>Game Settings :</h2>
+        <p>You can change settings about the game (Game version, screen size...) below :</p>
+        <h3><label for="version">Game version :</h3></label>
+
+        <select id="version">
+            <option value="1.8">1.8</option>
+            <option value="1.8.1">1.8.1</option>
+            <option value="1.8.2">1.8.2</option>
+            <option value="1.8.3">1.8.3</option>
+            <option value="1.8.4">1.8.4</option>
+            <option value="1.8.5">1.8.5</option>
+            <option value="1.8.7">1.8.7</option>
+            <option value="1.8.8">1.8.8</option>
+        </select>
+        <h3>Enable experimental developement versions (Snapshots) :</h3>
+        <input type="checkbox" id="snapshots">
+        <label for="fullscreen">Enable experimental developement versions</label>
+        <br><input type="checkbox" id="beta">
+        <label for="beta">Allow use of old "Beta" Minecraft versions (2010–2011)</label></br>
+    </section>
+    <section class="display-settings">
+        <h2><b>Display & Java Settings</b></h2>
+        <p>Change display and performance settings below:</p>
+        <h3><label for="display">Display Size :</h3></label>
+
+        <select id="display">
+            <option value="854 x 480">854 x 480</option>
+            <option value="1280 x 720">1280 x 720</option>
+            <option value="1366 x 768">1366 x 768</option>
+            <option value="1600 x 900">1600 x 900</option>
+            <option value="1920 x 1080">1920 x 1080</option>
+            <option value="2560 x 1440">2560 x 1440</option>
+            <option value="3840 x 2160">3840 x 2160</option>
+        </select>
+        <br><br><input type="checkbox" id="game-fullscreen">
+        <label for="game-fullscreen">Start game in fullscreen mode</label></br></br>
+        <h3>JVM Arguments (RAM)</h3>
+            <div class="jvm-arguments">
+                <label for="user">JVM Arguments:</label>
+                <input type="text" id="jvm" placeholder="-Xms512M -Xmx1024M">
+            </div>
+
+    </section>
+    <section class="save-option">
+        <div class="footer-option">
+        <a href="#save"> <button type="button">Save settings</button></a>
+        <br><a href="index.html"> <button type="button">Cancel</button></a></br>
+    </section>
+
+
+</main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
